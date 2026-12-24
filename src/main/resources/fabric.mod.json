@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "autotrigger",
+  "version": "1.0.0",
+  "name": "Auto Trigger Attack",
+  "description": "Автоматически атакует существо при наведении с учётом кулдауна оружия.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.autotrigger.AutoTriggerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
